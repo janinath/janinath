@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Janisha and I'm a Python-Django Developer from India</p>
+<p align="left">My name is Janisha and I'm a Python-Django Developer from India , Presently living in UAE</p>
 
 ###
 
